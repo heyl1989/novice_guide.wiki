@@ -102,9 +102,10 @@ public class GuidDialog extends Dialog {
 
 }
 
+`
 
-
-  <style name="DialogBackgroundNull" parent="@android:style/Theme.Dialog">
+```
+ <style name="DialogBackgroundNull" parent="@android:style/Theme.Dialog">
         <item name="android:windowFrame">@null</item> <!--无边框-->
         <item name="android:windowIsFloating">true</item><!--悬浮在父界面之上-->
         <item name="android:windowIsTranslucent">true</item><!--允许呈现半透明状态-->
@@ -113,4 +114,4 @@ public class GuidDialog extends Dialog {
         <item name="android:backgroundDimEnabled">true</item> <!-- 允许周围模糊 -->
         <item name="android:backgroundDimAmount">0.6</item><!--设置模糊灰度-->
     </style>
-`
+```
